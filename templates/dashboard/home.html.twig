@@ -1,0 +1,52 @@
+{% extends 'dashboard_template/index.html.twig' %}
+{% block head %}
+    <link href="https://cdn.jsdelivr.net/npm/froala-editor@4.2.2/css/froala_editor.pkgd.min.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/froala-editor@4.2.2/js/froala_editor.pkgd.min.js"></script>
+
+
+    <link rel="stylesheet" href="{{ asset('css/froala.css') }}">
+
+{% endblock %}
+
+
+{% block content %}
+    <div id="editor"></div>
+
+
+    <script>
+        // Froala editor
+        var froalaEditor = new FroalaEditor('#editor', {
+            quickInsertEnabled: false,
+            // untuk upload image
+            imageUploadURL: "http://127.0.0.1:8000/api/image",
+
+            // untuk image manager load image
+            imageManagerLoadURL:  "http://127.0.0.1:8000/api/image",
+            imageManagerLoadMethod:"GET",
+
+            // untuk image manager hapus image
+            imageManagerDeleteURL:  "http://127.0.0.1:8000/api/image",
+            imageManagerDeleteMethod:"DELETE",
+
+            height: 400,
+            toolbarInline: false,
+            placeholderText: 'write your content',
+            toolbarButtons: [
+                'bold', 'insertHR', 'italic',
+                'underline', 'insertImage',
+                'insertLink', 'html', 'paragraphFormat'
+            ]
+        });
+
+
+
+        // Tangani submit form
+        document.getElementById("form").addEventListener("submit", function (e) {
+            // ambil isi Froala
+            var content = froalaEditor.html.get();
+
+            // masukkan ke hidden input
+            document.getElementById("content").value = content;
+        });
+    </script>
+{% endblock %}

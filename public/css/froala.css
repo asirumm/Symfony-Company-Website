@@ -1,0 +1,95 @@
+/* Untuk area teks Froala */
+#editor p,i,b,h1,h2,h3,h4,h5,code,pre{
+    color: white !important;
+}
+.fr-wrapper{
+    border: none !important;
+}
+.fr-second-toolbar{
+    background: var(--primary);
+    border: 1px solid var(--line-color);
+}
+.fr-view {
+    font-size: 16px !important;
+    line-height: 1.6;
+    background: var(--primary);
+    border: 1px solid var(--line-color);
+}
+
+
+
+#bold-1 svg path {
+    fill: white;
+}
+#insertHR-1 svg path{
+    fill: white;
+}
+#italic-1 svg path{
+    fill: white;
+}
+#underline-1 svg path{
+    fill: white;
+}
+#insertImage-1 svg path{
+    fill: white;
+}
+#insertLink-1 svg path{
+    fill: white;
+}
+#html-1 svg path{
+    fill: white;
+}
+#paragraphFormat-1 svg path{
+    fill: white;
+}
+#editor #dropdown-menu-paragraphFormat-1{
+    border: 1px solid var(--line-color);
+}
+#editor #dropdown-menu-paragraphFormat-1 a{
+    background: var(--primary) !important;
+}
+#editor #dropdown-menu-paragraphFormat-1 pre{
+    color: white;
+}
+#editor #dropdown-menu-paragraphFormat-1 a:hover{
+    text-decoration: underline;
+}
+
+
+/*HOVER*/
+#bold-1:hover {
+    background: var(--line-color);
+}
+#insertHR-1:hover {
+    background: var(--line-color);
+}
+#italic-1:hover {
+    background: var(--line-color);
+}
+#underline-1:hover {
+    background: var(--line-color);
+}
+#html-1:hover {
+    background: var(--line-color);
+}
+#insertImage-1:hover {
+    background: var(--line-color);
+}
+#insertLink-1:hover {
+    background: var(--line-color);
+}
+#paragraphFormat-1:hover {
+    background: var(--line-color) !important;
+}
+
+
+
+
+
+.fr-toolbar{
+    background: var(--primary);
+    border: 1px solid var(--line-color);
+}
+.fr-second-toolbar{
+    border-radius: 2px !important;
+}

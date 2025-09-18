@@ -1,0 +1,94 @@
+input, textarea, select{
+    border: 1px solid var(--line-color);
+    border-radius: var(--border-radius);
+    font-size: var(--font-size-normal);
+    padding: 7px;
+    cursor: pointer;
+    display: inline-block;
+}
+textarea:focus, input:focus, select:focus {
+    border: 2px solid var(--accent-color);
+}
+input::placeholder,
+textarea::placeholder {
+    color: var(--line-color);
+}
+
+
+select{
+    min-width: 10em;
+    background: var(--primary);
+    color: var(--text-color);
+}
+
+input[type="checkbox"]{
+    padding: 9px;
+}
+input[type="radio"]{
+    padding: 9px;
+}
+input[type="checkbox"]:checked::after {
+    content: '\2713';
+    position: absolute;
+    font-size: 22px;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+}
+input[type="radio"]:checked::after{
+    content: '\00d7';
+    color: var(--text-color);
+    position: absolute;
+    font-size: 21px;
+    transform: translate(-50%, -50%);
+}
+
+
+
+
+.custom-file-upload {
+    height: 100px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    gap: 20px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--line-color);
+    background-color: var(--primary);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0px 48px 35px -48px rgba(0,0,0,0.1);
+}
+
+.custom-file-upload .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+}
+
+.custom-file-upload .icon svg {
+    height: 80px;
+    fill: var(--text-color);
+    font-size: 30px;
+}
+
+.custom-file-upload .text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.custom-file-upload .text span {
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+.custom-file-upload input {
+    display: none;
+}
+
+
+
